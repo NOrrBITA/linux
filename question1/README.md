@@ -1,4 +1,4 @@
-uestion 1: Environment Verification
+Question 1: Environment Verification
 1. User Identity Verification
 Command 1: whoami Explanation: I ran this command to confirm exactly which user account I am currently logged into on the IxD Systems lab machine.
 
@@ -31,4 +31,5 @@ Command: uname -r Explanation: This command allowed me to check the specific ker
 Command: ping -c 4 www.google.com Explanation: I sent four ICMP request packets to Google's server to confirm that my lab machine has active internet connectivity.
 
 10. System Health Awareness
+
 Command: uptime Explanation: I checked the system's "uptime" to see how long it has been running and to observe the current system load averages.
